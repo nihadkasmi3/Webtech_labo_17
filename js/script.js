@@ -1,10 +1,5 @@
-firstParagraphEl.classList.add("highlight");
-secondParagraphEl.classList.add("highlight");
+let bgGreyEl = document.querySelector("#bg-grey");
+let styles = window.getComputedStyle(bgGreyEl);
+let backgroundColor = styles.backgroundColor;
 
-console.log(firstParagraphEl.classList);
-console.log(secondParagraphEl.classList);
-
-secondParagraphEl.classList.remove("highlight");
-
-console.log(firstParagraphEl.classList);
-console.log(secondParagraphEl.classList);
+console.log(backgroundColor);
