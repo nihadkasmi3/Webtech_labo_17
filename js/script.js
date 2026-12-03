@@ -1,5 +1,10 @@
-let firstParagraphEl = document.querySelector(".first-paragraph");
-let secondParagraphEl = document.querySelector(".second-paragraph");
+firstParagraphEl.classList.add("highlight");
+secondParagraphEl.classList.add("highlight");
 
-firstParagraphEl.style.color = "#0000FF";
-secondParagraphEl.style.color = "#FF0000";
+console.log(firstParagraphEl.classList);
+console.log(secondParagraphEl.classList);
+
+secondParagraphEl.classList.remove("highlight");
+
+console.log(firstParagraphEl.classList);
+console.log(secondParagraphEl.classList);
