@@ -1,8 +1,10 @@
-const list = document.querySelector("#lijst");
-console.log(`De lijst heeft ${list.children.length} children`)
+let listEl = document.querySelector(`#lijst`);
+let newListItem = document.createElement(`li`);
+newListItem.textContent = "Nieuw bovenaan";
 
-const items = document.querySelectorAll("#lijst li");
+listEl.insertBefore(newListItem, listEl.firstChild);
 
-items.forEach((item, index) => {
-  item.textContent = `${index + 1}. ${item.textContent}`;
-});
+let newItem2 = document.createElement("li");
+newItem2.textContent = "Nieuw onderaan";
+
+listEl.appendChild(newItem2);
